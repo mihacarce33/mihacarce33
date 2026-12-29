@@ -33,7 +33,7 @@ My work code is in private company repositories, so what you see here is univers
 | [**Fit Space**](https://github.com/mihacarce33/Fit-Space) | Gym management app with QR-code check-in and subscriptions. Began as a 48-hour hackathon project in a team of five. | Angular, Express, MySQL |
 | [**Education Knowledge Graph**](https://github.com/mihacarce33/mk-education-knowledge-graph) | Translates education ontologies into Macedonian with a local language model and validates the result. | Python, FastAPI, RDF, Ollama |
 | [**Stock Market Prediction**](https://github.com/mihacarce33/macedonian-stock-prediction) | Technical and fundamental analysis of Macedonian stocks with price prediction. Team of three. | Python, LSTM |
-| [**BookStore**](https://github.com/mihacarce33/Book-Store) | Online bookshop with cart, checkout, user roles and an admin panel. Team project. | C#, ASP.NET Core MVC |
+| [**BookStore**](https://github.com/mihacarce33/Book-Store) | Online bookshop with cart, checkout, user roles and an admin panel. Imports books from a public API. | C#, ASP.NET Core MVC |
 | [**Portfolio**](https://github.com/mihacarce33/mihail-petrov-portfolio) | My website, with no framework and no build step. | HTML, CSS, JavaScript |
 
 ---
